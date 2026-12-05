@@ -1,0 +1,14 @@
+{
+  "generated": true,
+  "title": "Módulo 2 · Fundamentos de Machine Learning",
+  "slug": "fundamentos-machine-learning",
+  "structure": "ediciones",
+  "active_path": "ediciones/2027",
+  "active_year": 2027,
+  "units": [
+    "ediciones/2026",
+    "ediciones/2027"
+  ],
+  "site": "https://sebastiancontz.github.io/ust-diplomado-ia-curso-ml",
+  "source_sha": "3b405f6cd8c8d01b1a2cdc6e42abdb3013a9ce2b"
+}
