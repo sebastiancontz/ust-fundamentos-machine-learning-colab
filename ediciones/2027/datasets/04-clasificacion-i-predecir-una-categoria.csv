@@ -1,0 +1,151 @@
+C#antiguedad_meses,C#uso_mensual_horas,C#reclamos,D#tipo_plan,D#pago_automatico,cD#renovacion
+14,21,2,Estándar,No,No renueva
+16,37,0,Premium,No,Renueva
+4,28,3,Premium,No,No renueva
+29,27,2,Básico,Sí,No renueva
+48,6,0,Estándar,No,Renueva
+18,9,2,Premium,No,Renueva
+3,5,0,Básico,No,No renueva
+11,22,2,Estándar,Sí,Renueva
+0,21,0,Básico,No,No renueva
+42,5,1,Básico,Sí,Renueva
+44,25,2,Básico,No,No renueva
+9,35,0,Básico,Sí,Renueva
+26,28,4,Básico,Sí,No renueva
+7,37,1,Básico,Sí,Renueva
+36,4,1,Estándar,Sí,No renueva
+6,21,3,Básico,No,Renueva
+7,15,1,Premium,Sí,Renueva
+6,0,0,Básico,No,No renueva
+5,36,2,Básico,Sí,No renueva
+8,31,1,Básico,No,Renueva
+23,19,1,Básico,No,Renueva
+15,14,1,Estándar,No,No renueva
+39,14,0,Básico,Sí,Renueva
+39,33,4,Básico,Sí,No renueva
+24,30,0,Básico,No,Renueva
+37,35,4,Estándar,Sí,No renueva
+45,1,2,Premium,Sí,No renueva
+14,8,2,Básico,Sí,No renueva
+23,6,3,Básico,Sí,Renueva
+31,29,4,Premium,Sí,No renueva
+15,13,1,Estándar,No,No renueva
+45,32,3,Básico,Sí,Renueva
+28,5,1,Premium,Sí,Renueva
+25,6,3,Premium,No,No renueva
+38,1,1,Básico,Sí,Renueva
+25,5,0,Estándar,Sí,Renueva
+38,4,3,Básico,Sí,Renueva
+39,33,2,Básico,No,Renueva
+8,29,1,Básico,Sí,No renueva
+37,18,4,Estándar,Sí,Renueva
+25,24,2,Básico,No,No renueva
+4,9,3,Básico,Sí,No renueva
+14,34,2,Básico,Sí,Renueva
+28,17,0,Estándar,No,Renueva
+44,3,3,Básico,No,No renueva
+38,6,3,Básico,No,Renueva
+30,33,0,Estándar,No,Renueva
+7,34,3,Básico,No,No renueva
+31,6,1,Básico,Sí,Renueva
+13,20,3,Estándar,Sí,No renueva
+13,4,1,Premium,No,No renueva
+11,40,1,Estándar,No,Renueva
+22,23,4,Básico,No,No renueva
+29,23,1,Premium,No,No renueva
+25,4,2,Premium,No,No renueva
+3,14,2,Básico,Sí,No renueva
+3,13,2,Básico,No,No renueva
+44,32,0,Estándar,Sí,Renueva
+44,33,2,Básico,Sí,Renueva
+0,27,2,Estándar,Sí,No renueva
+4,1,1,Estándar,No,No renueva
+44,1,2,Premium,No,Renueva
+3,40,1,Básico,Sí,Renueva
+32,25,2,Estándar,No,Renueva
+4,3,1,Estándar,Sí,No renueva
+27,2,0,Básico,No,No renueva
+26,9,3,Básico,Sí,No renueva
+26,33,2,Básico,No,Renueva
+11,12,0,Estándar,No,No renueva
+8,38,4,Estándar,No,No renueva
+12,27,1,Premium,No,No renueva
+25,31,3,Básico,Sí,No renueva
+37,8,0,Premium,No,Renueva
+16,2,2,Básico,Sí,Renueva
+29,10,4,Estándar,No,No renueva
+40,6,0,Premium,Sí,Renueva
+28,5,2,Estándar,Sí,No renueva
+16,16,3,Básico,Sí,No renueva
+27,37,2,Básico,Sí,Renueva
+40,40,2,Básico,Sí,No renueva
+29,10,4,Premium,Sí,Renueva
+17,4,0,Premium,Sí,Renueva
+7,9,2,Estándar,No,No renueva
+33,31,2,Básico,No,No renueva
+31,16,4,Básico,No,No renueva
+47,10,0,Estándar,Sí,Renueva
+19,30,1,Premium,Sí,Renueva
+20,36,0,Estándar,Sí,Renueva
+38,18,1,Básico,No,Renueva
+34,38,1,Premium,No,Renueva
+33,6,0,Estándar,No,Renueva
+8,35,2,Estándar,No,No renueva
+26,0,2,Estándar,No,No renueva
+43,35,3,Básico,Sí,Renueva
+31,19,0,Estándar,Sí,Renueva
+16,20,4,Estándar,No,No renueva
+16,14,4,Básico,Sí,No renueva
+43,14,2,Estándar,No,Renueva
+39,18,1,Premium,Sí,Renueva
+28,1,2,Estándar,Sí,Renueva
+17,5,0,Premium,Sí,Renueva
+27,27,1,Básico,Sí,Renueva
+18,6,2,Estándar,Sí,Renueva
+44,34,2,Básico,Sí,Renueva
+34,34,2,Estándar,No,Renueva
+37,7,2,Estándar,No,Renueva
+33,22,2,Premium,Sí,Renueva
+19,38,0,Básico,Sí,No renueva
+0,38,3,Premium,No,No renueva
+36,18,0,Básico,Sí,Renueva
+7,25,0,Básico,No,No renueva
+46,39,3,Premium,Sí,Renueva
+2,3,1,Básico,Sí,No renueva
+28,8,0,Básico,No,Renueva
+44,8,3,Estándar,Sí,No renueva
+19,24,3,Básico,Sí,No renueva
+41,26,1,Básico,Sí,No renueva
+23,40,3,Básico,Sí,Renueva
+31,27,1,Básico,No,No renueva
+10,18,0,Básico,No,No renueva
+7,19,0,Premium,Sí,Renueva
+26,28,2,Estándar,Sí,Renueva
+30,30,2,Premium,No,Renueva
+9,1,2,Básico,Sí,No renueva
+6,11,0,Estándar,Sí,No renueva
+37,40,0,Estándar,No,Renueva
+0,12,0,Premium,No,No renueva
+16,36,2,Básico,Sí,Renueva
+22,4,0,Premium,Sí,No renueva
+40,6,2,Básico,Sí,Renueva
+41,20,1,Básico,Sí,No renueva
+39,11,3,Básico,No,Renueva
+30,38,2,Estándar,Sí,Renueva
+14,19,0,Básico,Sí,Renueva
+9,21,0,Básico,No,Renueva
+42,14,1,Básico,Sí,Renueva
+15,23,3,Básico,Sí,No renueva
+9,21,1,Premium,Sí,Renueva
+40,36,4,Básico,Sí,No renueva
+33,14,2,Premium,Sí,No renueva
+45,19,0,Estándar,Sí,Renueva
+2,3,1,Estándar,Sí,No renueva
+7,37,0,Básico,Sí,No renueva
+45,11,2,Básico,Sí,No renueva
+0,20,0,Estándar,Sí,Renueva
+24,38,2,Estándar,Sí,Renueva
+6,32,2,Básico,No,No renueva
+7,22,0,Básico,Sí,Renueva
+17,12,3,Estándar,Sí,No renueva
+5,30,0,Básico,No,Renueva
